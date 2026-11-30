@@ -158,7 +158,32 @@ Heparan Sulfate = Heparin-like polysaccharide attached to proteins
   -Prevents blood clotting by activating protease inhibitor antithrombin
   -Binding to various cells regulates development and formation of blood vessels
   
+Glycoconjugates:
+  -Glycoprotein:
+    -A protein with small oligosaccharides attached
+    -Attached by anomeric carbon
+    -Half of mammalian proteins are glycoproteins
+    -Carbohydrates play a role in protein-protein recognition
+    -Some bacteria glycosylate few of their proteins
+    -Viral proteins heavily glycosylated, helps evade the immune system
+  -Glycolipids
+    -Lipids attached to oligosaccharides
+    -Part of plant and animal cell membranes 
+    -In vertebrates, ganglioside carbohydrate composition determines blood groups
+    -In gram-negative bacteria, lipopolysaccharides cover the peptidoglycan layer
+  -Extracellular Matrix (ECM):
+    -Material outside cell
+    -Strength, elasticity, and physical barrier in tissues 
+    -Components
+      -Proteoglycan aggregates 
+      -Collagen fibers
+      -Elastin (fibrous protein)
+    -ECM is barrier to tumor cells trying to invade 
+      -Some tumors secrete heparinase that degrades ECM
 
+Lectins:
+  -Found in all organisms
+  -Proteins that bind sugars with high affinity
 
 
 
