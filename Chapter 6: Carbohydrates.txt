@@ -51,6 +51,69 @@ Structures To Know:
   -Lactose, sucrose
   -Glycogen, starch
 
-Pentoses and Hexoses readily undergo intramolecular cyclization 
+Hawthorn Projection:
+  - Right = up
+  - Left = down
+
+Pentoses and Hexoses Readily Undergo Intramolecular Cyclization:
   -Last chiral OH attacks carbonyl 
   -Carbonyl carbon (C1) also known as anomeric carbon 
+  -Anomeric carbon usually drawn on right
+  -Mutarotation: α = anomeric OH pointing down, β = anomeric OH pointing up
+  -6-Member Oxygen containing ring = Pyranose
+  -5-Member Oxygen containing ring = Furanose
+  -Rings and open chains exist in equilibrium 
+
+Reducing Sugars:
+  -Aldehydes can reduce Cu2+ to Cu+ (Benedict's test)
+  -Glucose is a reducing sugar
+  -Anomeric OH must be accessible to reduce 
+
+Colorimetric Glucose Analysis
+  -Enzymatic methods quantify reducing sugars 
+  -The enzyme glucose oxydase converts glucose to glucono-δ-lactone and hydrogen peroxide
+  -Hydrogen peroxide oxidizes organic molecules to highly colored compounds
+  -Electrochemical detection in portable glucose monitors 
+
+Important Hexose Derivatives:
+  -OH subbed for:
+    -Amino Group
+    -Amino and acetic acid
+    -Carboxylic acid
+    -Deoxy
+    -Phosphate (Trap glucose)
+
+Disaccharides:
+  -2 sugar molecules joined via glycosidic bonds between anomeric and hydroxyl carbon
+  -Second monomer is reducing of anomeric OH is free
+  -First monomer's anomeric OH is involved in bond (Non-reducing)
+  -2 glucose = maltose
+  -D-glucose + D-galactose = Lactose
+  -D-glucose + D-fructose = Sucrose
+
+Polysaccharides:
+  -Natural carbohydrates usually found as polymers called glycans
+  -Can be:
+    -homopolysaccharaides  
+    -heteropolyssacharides 
+    -linear 
+    -branched
+  -No defined molecular weight
+  -Energy:
+    -Starch (plants)
+    -Glycogen (animals)
+  -Structure:
+    -Cellulose (plants)
+    -Chitin (insects)
+
+Glycogen:
+  -Branched homopolysaccharide of glucose
+  -α 1->4 linkw
+  -Branch points with α 1->6 linkers every 8-12 residues
+  -Molecular weight in several millions
+  -Main storage polysaccharide in animals
+  -Abundant in liver and skeletal muscle
+
+
+
+
