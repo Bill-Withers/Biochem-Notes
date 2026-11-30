@@ -108,11 +108,57 @@ Polysaccharides:
 
 Glycogen:
   -Branched homopolysaccharide of glucose
-  -α 1->4 linkw
+  -α 1->4 links
   -Branch points with α 1->6 linkers every 8-12 residues
   -Molecular weight in several millions
   -Main storage polysaccharide in animals
   -Abundant in liver and skeletal muscle
+
+Starch:
+  -Mixture of 2 homopolysaccharides of glucose
+  -Amylose is an unbranched polymer (α 1->4) lined residue
+  -Amylopectin is a branched, but branch points with α 1->6 every 24-30 residues
+    -Molecular weight up to 200 million
+  -Main storage polysaccharides in plants
+
+Metabolism of Glycogen and Starch:
+  -Glycogen and Starch often form granules in cells
+  -Granules contain enzymes that synthesize and degrade these polymers
+  -Glycogen and amylopectin have one reducing end but many non-reducing ends
+  -Enzymatic processing occurs simultaneously in many non-reducing ends
+
+Cellulose:
+  -Branched homopolysaccharide of glucose
+  -Glucose monomers form β 1->4 links, hydrogen bonds between adjacent monomers 
+  -Hydrogen bonds between chains
+  -Tough and water-insoluble
+  -Cotton almost pure cellulose
+  -Most abundant polysaccharide in nature
+
+Metabolism of Cellulose:
+  -Difficult substrate to act on
+  -Fungi, bacteria, protozoa, and termites make cellulase to use wood for energy
+
+Chitin:
+  -Linear homopolysaccharide of N-acetylglucosamine
+  -β 1->4 links
+  -Forms extended fibers similar to cellulose
+  -Hard, insoluble, but flexible
+  -In mushroom cell walls, exoskeletons of insects, spiders, crabs, and other arthropods
+
+Agar and Agarose:
+  -Agar = Complex mixture of heteropolysaccharides, containing modified galactose units
+    -Component of cell wall in some seaweed
+  -Agarose = Component of agar
+    -Used to grow bacteria or do electrophoresis 
+
+Heparin = Linear Polymer
+Heparan Sulfate = Heparin-like polysaccharide attached to proteins
+  -Highest negative charge density biomolecules
+  -Prevents blood clotting by activating protease inhibitor antithrombin
+  -Binding to various cells regulates development and formation of blood vessels
+  
+
 
 
 
