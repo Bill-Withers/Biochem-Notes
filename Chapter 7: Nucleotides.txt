@@ -1,1 +1,48 @@
+Central Dogma of Molecular Biology:
+  -3 billion nucleotides in human DNA
+    -Only 5-10% of human genome is transcribed
+    -Only ~2% is protein coding
+      -There must be elements that say what and where to activate
+      -See Protein Production Sequence picture
+
+Nucleotide Functions:
+  -Energy for metabolism (ATP)
+  -Enzyme cofactor (NAD)
+  -Signal transduction (cAMP)
+
+Nucleic Acid Functions:
+  -Genetic info storage (DNA)
+  -Genetic info transmission (mRNA)
+  -Processing genetic information (Ribosomes)
+  -Protein synthesis (tRNA and rRNA)
+
+DNA Strands:
+  -2 chains complementary to each other
+  -Antiparallel
+  -Read from 5' end  to 3' end
+
+Replication:
+  -Strands separated
+  -DNA Polymerase makes complements for each strand
+  -New double helix has 1 daughter and 1 parent strand
+
+Nucleobase:
+  -Nitrogenous Base
+Nucleoside:
+  -Nitrogenous Base
+  -Pentose
+Nucleotide:
+  -Nitrogenous Base
+  -Pentose
+    -β-D-ribofuranose in RNA
+    -β-2'-deoxy-D-ribofuranose in DNA
+  -Phosphate
+
+Sugar Pucker Mode:
+  -Different puckered conformations of sugar are possible 
+  -See Sugar Pucker Mode picture
+
+Phosphate Group:
+  -
+
 
