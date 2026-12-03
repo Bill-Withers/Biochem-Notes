@@ -52,6 +52,105 @@ Nucleobases:
   -Derivatives of pyrimidine or purine
   -Nitrogen-containing heteroaromatic molecules 
   -Planar or almost planar
-  -
 
+Pyrimidine Bases:
+  -See Pyrimidine picture
+  -Cytosine is found in both DNA and RNA (N3 has a pKa of 4.5, neutral at pH 7)
+  -Thymine is only in DNA (N3 has a pKa of 9.5, neutral at pH 7)
+  -Uracil is only found in RNA
+  -See Pyrimidine Nucleobases picture
 
+Purine Bases:
+  -See Purine picture
+  -Adenine is found in both DNA and RNA (N1 pKa = 3.8, neutral at pH 7)
+  -Guanine is found in both DNA and RNA (N7 pKa = 2.4, neutral at pH 7)
+  -See Purine Nucleobases picture
+
+β-N-Glycosidic Bond:
+  -In nucleotides, the pentose ring is attached to the nucleobase by this
+  -Formed to anomeric carbon in sugar in β configuration
+    -Formed to position N1 in pyrimidines and position N9 in purines
+  -Very stable, cleavage is catalyzed by acid
+  -See β-N-Glycosidic Bond picture
+
+Nucleotide Nomenclature:
+  -See Nucleotide Nomenclature picture
+
+Minor Nucleosides in DNA:
+  -Modification after DNA synthesis:
+    -Methyl cytosine in eukaryotes and bacteria
+    -N6-methyl adenosine in bacteria only
+  -Epigenetic Marker:
+    -Marks own DNA so cells degrade foreign DNA, in prokaryotes
+    -Marks what genes to be active, in eukaryotes
+
+Minor Nucleosides in RNA:
+  -Inosine (I) sometimes found in the "wobble" position of the anticodon in tRNA
+    -Made by de-aminating adenosine
+    -Provides richer genetic code
+    -2 Bonds between I-U, I-C, and I-A
+    -See Inosine Formation picture
+  -Pseudouridine (Ψ) is found widely in tRNA and rRNA
+    -More common in eukaryotes, also in eubacteria
+    -Made from uridine by enzymatic isomerization after RNA synthesis
+    -May stabilize the structure of tRNA
+    -May help in folding of rRNA
+    -See Pseudouridine Formation picture
+
+Polynucleotides:
+  -Covalent bonds formed via phosphodiester linkages
+    -Negatively charged backbone
+  -DNA backbone is fairly stable:
+    -Hydrolysis accelerated by DNase
+  -RNA backbone is unstable:
+    -RNA lasts a few years in water
+    -mRNA lasts a few hours in cells
+  -Linear polymers (No branching or cross-links)
+  -Directionality:
+    -Read from 5' to 3'
+  -See Structure of Ribonucleic Acids picture
+
+Hydrolysis of RNA:
+  -Unstable under alkaline conditions or enzymes (Rnase)
+    -See RNA Hydrolysis picture
+  -RNase is abundant around us:
+    -S-RNase in plants prevents inbreeding
+    -RNase P is a ribozyme (Enzyme made of RNA)
+    -Dicer cleaves double-stranded RNA into oligonucleotides
+      -Protection from viral genomes
+      -RNA interference technology
+
+Hydrogen Bonding Interactions:
+  -A Pairs with T
+    -Bond lengths = 2.8 and 3.0 Å
+    -Total length = 11.1 Å
+  -C pairs with G
+    - Bond lengths = 2.9 and 3.0 Å
+    -Total length = 10.8 Å
+  -Purine base bonds with Pyrimidine base
+  -Chargaff's Rules:
+    -DNA composition varies by species
+    -Different tissues of the same spaciest have the same base composition 
+    -DNA of an organism does not change over its lifetime
+    - %A=%T and %C=%G
+    – %A+G = %T+C
+
+β-DNA:
+  -Most common form of DNA
+  -Backbone outside, bases inside
+  -Double helix
+  -Right handed
+  -Antiparallel
+  -C2'endo
+  -Major (36 Å)and Minor (3.4 Å) grooves
+  - 20Å across
+
+Other forms of DNA:
+  -See Other Forms of DNA picture
+
+UV Absorption of Nucleobases:
+  -Absorb UV light at 250-270 nm due to π -> π* electronic transfer (Avg max = 260nm)
+  -Excited states of common nucleobases decay rapidly by radiationless transitions 
+    -Effective photoprotection of genetic meterial
+    -No fluorescence from nucleic acids
+  -Direct detection and quantification by UV/Vis spectrophotometry
