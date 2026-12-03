@@ -144,6 +144,7 @@ Hydrogen Bonding Interactions:
   -C2'endo
   -Major (36 Å)and Minor (3.4 Å) grooves
   - 20Å across
+  -See β-DNA picture
 
 Other forms of DNA:
   -See Other Forms of DNA picture
