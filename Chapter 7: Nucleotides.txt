@@ -43,6 +43,15 @@ Sugar Pucker Mode:
   -See Sugar Pucker Mode picture
 
 Phosphate Group:
+  -Negative charge at neutral pH 
+  -Typically attached to 5' position (May be attached to other positions)
+  -Nucleic acids are built with 5'-triphosphates
+    -1 phosphate moiety per nucleotide
+
+Nucleobases:
+  -Derivatives of pyrimidine or purine
+  -Nitrogen-containing heteroaromatic molecules 
+  -Planar or almost planar
   -
 
 
