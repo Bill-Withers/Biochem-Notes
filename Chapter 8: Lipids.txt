@@ -42,13 +42,36 @@ Fatty Acids:
   -Carbon 1 is the carboxylic carbon
   -Almost all natural fatty acids have an even number of carbons
   -Most natural natural fatty acids are unbranched
-  Nomenclature
+  -Nomenclature:
     -Saturated = no double bonds between carbons (Saturated with hydrogens)
     -Monounsaturated = One double bond between carbons
     -Polyunsaturated = more than one double bond between carbons
     -Ratio of # of carbons to # of double bonds
     -Denote double bonds by using Δ and then the beginning of every double bond as an exponent
-    -See Fatty Acid Nomenclature
     -Final carbon in a chain is called the Omega (ω)
     -Count like delta but in reverse
-    -See Omega nomemclature
+    -See Fatty Acid Nomenclature picture
+  -Conformation:
+    -Saturated chains adopt extended conformations 
+    -Double bonds are commonly cis, causing kinks in the chain
+    -See Fatty Acid Packing picture
+  -Melting
+    -Saturated fatty acids pack in a fairly orderly way due of favorable interactions
+    -Unsaturated fatty acids have less orderly packing because of cis kinks
+      -Lower melting point than saturated fatty acids
+  -Hydrogenation:
+    -Use hydrogen gas and nickel to reduce double bonds
+    -Some become trans fats in the process
+  -Trans Fats:
+    -Higher melting point than cis double bonds, allows for better packing
+    -Increased risk of heart disease
+Triacylglycerols (Nonpolar):
+  -Majority of fatty acids in biological systems in this form
+  -Solid ones are called fats
+  -Liquids called oils
+  -Body fat is the primary form of storage 
+  -Less soluble in water than fatty acids, no charges or carboxylate group
+  -
+
+
+
