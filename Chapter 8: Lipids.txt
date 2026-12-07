@@ -1,1 +1,54 @@
+Functions:
+  -Energy Storage (Fats and Oils)
+  -Membranes (Phospholipids and Sterols)
+  -Signals and Cofactors (Hormones and Vitamins)
 
+Structure:
+  -Polar head
+  -Long hydrophobic tail
+  -Insoluble in water
+
+Energy Storage:
+  -Reduced compounds = lots of energy
+  -Hydrophobic nature = tight packing
+
+Insulation From Environment:
+  -Low thermal conductivity
+  -High heat capacity (Can "absorb" heat)
+  -Mechanical protection (Can absorb shocks)
+
+Water Repellant:
+  -Hydrophobic nature = keep surface of organism dry
+    -Prevents excessive wetting (birds)
+    -Prevents loss of water via evaporation 
+
+Cofactors for Enzymes:
+  -Vitamin K = blood clot formation
+  -Coenzyme Q = ATP synthesis in mitochondria
+
+Signaling Molecules:
+  -Paracrine hormones (act locally)
+  -Steroid hormones (act body-wide)
+  -Growth factors
+  -Vitamins A and D (hormone precursors)
+
+Pigments:
+  -Color of tomatoes, carrots, pumpkins, and some birds
+
+Vitamin E = Antioxidant
+
+Fatty Acids:
+  -Carboxylic acids with carbon chains from 4 to 36 carbons
+  -Carbon 1 is the carboxylic carbon
+  -Almost all natural fatty acids have an even number of carbons
+  -Most natural natural fatty acids are unbranched
+  Nomenclature
+    -Saturated = no double bonds between carbons (Saturated with hydrogens)
+    -Monounsaturated = One double bond between carbons
+    -Polyunsaturated = more than one double bond between carbons
+    -Ratio of # of carbons to # of double bonds
+    -Denote double bonds by using Δ and then the beginning of every double bond as an exponent
+    -See Fatty Acid Nomenclature
+    -Final carbon in a chain is called the Omega (ω)
+    -Count like delta but in reverse
+    -See Omega nomemclature
