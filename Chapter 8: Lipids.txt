@@ -71,7 +71,10 @@ Triacylglycerols (Nonpolar):
   -Liquids called oils
   -Body fat is the primary form of storage 
   -Less soluble in water than fatty acids, no charges or carboxylate group
-  -
+  -Less dense than water
+Fats Provide Efficient Fuel Storage
+  -Advantages Over Polysaccharides:
+    -
 
 
 
