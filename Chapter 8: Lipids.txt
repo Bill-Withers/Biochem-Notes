@@ -74,7 +74,93 @@ Triacylglycerols (Nonpolar):
   -Less dense than water
 Fats Provide Efficient Fuel Storage
   -Advantages Over Polysaccharides:
-    -
+    -Carry more energy per carbon because they are more reduced
+    -Carry less water per gram because they are nonpolar
+  -Glucose and Glycogen are for short-term energy needs, Fats are good for long term needs
+
+Lipid Classifications:
+  -Storage lipids(non-polar) = Tricylglycerols = 3 fatty acid chains connected to a glycerol
+  -Membrane Lipids (polar):
+    -Phospholipids:
+      -Glycerophospholipids:
+        -Two fatty acids and a phosphate or other head group attached to a glycerol
+        -Generally a 16 or 18 carbon saturated chain at C1
+        -Generally a 18 or 20 carbon unsaturated chain C2
+        -Phosphate group could be further esterified by alcohol, called a head group. 
+      -Sphingolipids:
+        -Fatty acid and phosphatidylcholine or other head group attached to sphingosine
+        -Fatty acid and sphingosine called a ceramide
+    -Glycolipids:
+      -Sphingolipids:
+        -Fatty acid and mono/disaccharide attached to sphingosine
+        -typically on outer face of plasma membranes
+      -Galactolipids (sulfolipids):
+        -Two fatty acids and a mono/disaccharide with a sulfate attached to glycerol
+        -Found in chloroplast membranes 
+        -Account for 70-80% of total membranes in plants
+        -Phosphate free
+    -Archaebacterial ether lipids:
+      -Glycerol phosphate attached to another glycerol thats attached to two Diphytanyl groups that are attached to another glycerol with a phosphate
+      -Exist in extreme conditions(High temp, low pH, high ionic strength)
+      -See Archea picture
+
+Phosphatidylcholine:
+  -Major component of most eukaryotic cell membranes 
+  -Many prokaryotes cannot synthesize it, membranes do not contain it
+  -Surfactant, often called lecithin 
+  -See Phosphatidylcholine picture
+
+Plasmalogen:
+  -Ether lipid
+  -Vinyl ether analog of phosphatidylethanolamine
+  -Common in vertebrate heart tissue
+  -Found in some protozoa and anaerobic bacteria 
+  -Function not well understood
+    -Resistant to cleavage by common lipases, but cleaved by few specific ones
+  -See Plasmalogen picture
+
+Platelet Activating Factor:
+  -Ether lipid
+  -Signaling lipid
+  -Aliphatic analog of Phosphatidylcholine
+  -Acetic acid has esterified position C2
+  -Stimulates aggregation of blood platelets 
+  -Plays roll in mediation of inflammation
+  -See Platelet Activating Factor Picture
+
+Phospholipids and Sphingolipids degradation:
+  -Most cells degrade and replace membrane lipids continually 
+  -Phospholipase A removes fatty acid and produces lysophospholipid in lysosome 
+
+Sterols:
+  -Steroid nucleus = 4 fused rings, almost planar and rigid
+  -Hydroxyl group in A-ring
+  -various non-polar side chains
+  -Functions:
+    -Cholesterol and related sterols present in membranes of most eukaryotic cells 
+      -Modulate fluidity and permeability 
+      -Thicken plasma membrane
+      -Most bacteria cannot synthesize
+      -Mammals obtain from food or by synthesizing it de novo in the liver 
+      -Binds to proteins for transport around body
+    -Many hormones are derivatives of sterols
+
+Steroid hormones:
+  -Oxidized derivatives of sterols
+  -No alkyl chain 
+  -More polar than cholesterol
+  -Synthesized from cholesterol in gonads and adrenal glands
+  -Carried through body by proteins
+  -Male and female sex hormones 
+  -Regulates gene expression 
+
+Biologically Active Lipids:
+  -Present in much smaller amounts than storage or structural lipids 
+  -Plays vital roles as signaling molecules (hormones) between. nearby cells 
+  -Lipid soluble vitamins (A,D,E, and K) are isoprenoid compounds 
+  -Vitamin A and D also function as hormones 
+  -Absorb visible light 
+    
 
 
 
