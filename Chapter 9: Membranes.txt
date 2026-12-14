@@ -1,1 +1,66 @@
+Membrane Functions:
+  -Defines cell boundary
+  -Allows import/export
+    -Import nutrients
+    -Export waste and toxins
+  -Retain metabolites and ions within cell
+  -Sense external signals and transmit information
+  -Provide compartmentalization within cell
+    -Separate energy-producing reactions from energy-consuming ones
+    -Keep proteolytic enzymes away from important cellular proteins 
+  -Produce and transmit nerve signals
+  -Store energy as a proton gradient
+  -Support synthesis of ATP
 
+Membrane Structure:
+  -Depends on type of lipid and concentration
+  -Micelles
+  -Liposomes
+  -Bilayer
+
+Micelle:
+  -Few dozen to a few thousand lipid molecules
+  -Wedge shaped cross section
+
+Vesicle (Liposome):
+  -Small bilayer
+  -Can contain artificially inserted proteins 
+  -Central cavity can hold dissolved molecules
+  -Fuses readily with cell membranes or each other
+  -Useful for drug delivery
+
+Bilayer:
+  -Two leaflets of lipid monolayers
+  -Polar heads on outside of membrane, non-polar tails on inside
+
+Composition:
+  -Depends on organism, tissue, and organelles
+  -Ratio of lipid to protein varies
+  -Type of phospholipid varies 
+  -Abundance of sterols varies
+    -Prokaryotes lack sterols
+  -Cholesterol predominant in plasma membrane, absent in mitochondria 
+  -Galactolipids abundant in chloroplasts but almost absent in animals 
+
+Common Features:
+  -Sheet-like, flexible structure 30-100 Angstrom thick (3-10 nm)
+  -Bilayer, except archaebacteria which has a monolayer of bifunctional lipids
+  -Stabilized by hydrophobic effect 
+  -Protein molecules can span membrane 
+  -Highly diversified composition
+
+Asymmetry:
+  -Every component of the membrane is asymmetric 
+  -Leaflets have different lipid compositions 
+    -Some lipids prefer to be either on the inside or the outside
+    -Inside more negatively charged (-60 mV)
+  -Proteins:
+    -Individual peripheral membrane proteins are only associated with one side of the membrane 
+    -Integral membrane proteins have different domains on different sides of the membrane 
+    -Specific lipid modification of proteins target the protein to a specific leaflet
+  -Carbohydrates are mostly on the outside of the cell
+  -Phosphatidylserine on outside of cell:
+    If on platelet, start blood clotting. Otherwise, start apoptosis
+
+Proteins in Membranes:
+  -
