@@ -160,7 +160,24 @@ Biologically Active Lipids:
   -Lipid soluble vitamins (A,D,E, and K) are isoprenoid compounds 
   -Vitamin A and D also function as hormones 
   -Absorb visible light 
-    
+
+Arachidonic Acid Derivatives as Signaling Lipids:
+  -Eicosanoids:
+    -Paracrine substances (can only act on cells near the point of synthesis)
+  -Enzymatic oxidation of arachidonic acid yields
+    -Prostaglandins (inflammation and fever)
+    -Thromboxanes (formation of blood clots)
+    -Leukotrienes (smooth muscle contraction in lungs)
+    -NonSteroidal AntiInflammatory Drugs
+
+Vitamin D regulates Calcium uptake
+Vitamin A involved in visual pigment and a precursor for other signaling hormones 
+Vitamin E, K and quinones act as antioxidants, aromatic ring destroys oxygen radicals to protect fatty acids, proteins, and nucleic acids
+
+Working with Lipids:
+  -Adsorption chromatography
+    -Insoluble polar matrix, like silica gel, on TLC plate or column
+    -Polar lipids retained, neutral lipids elute first
 
 
 
