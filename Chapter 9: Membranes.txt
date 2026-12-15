@@ -21,6 +21,7 @@ Membrane Structure:
 Micelle:
   -Few dozen to a few thousand lipid molecules
   -Wedge shaped cross section
+  -See Micelle picture
 
 Vesicle (Liposome):
   -Small bilayer
@@ -28,10 +29,12 @@ Vesicle (Liposome):
   -Central cavity can hold dissolved molecules
   -Fuses readily with cell membranes or each other
   -Useful for drug delivery
+  -See Vesicle picture
 
 Bilayer:
   -Two leaflets of lipid monolayers
   -Polar heads on outside of membrane, non-polar tails on inside
+  -See Bilayer picture
 
 Composition:
   -Depends on organism, tissue, and organelles
@@ -51,6 +54,7 @@ Common Features:
 
 Asymmetry:
   -Every component of the membrane is asymmetric 
+  -See Membrane Composition and Asymmetry picture
   -Leaflets have different lipid compositions: 
     -Some lipids prefer to be either on the inside or the outside
     -Inside more negatively charged (-60 mV)
@@ -77,6 +81,7 @@ Proteins in Membranes:
       -Lipid biosynthesis (some acyltransferases)
       -ATP synthesis (F 0F 1 ATPase/ATP synthase)
   -Types:
+    -See Membrane Proteins picture
     -Peripheral Membrane Proteins:
       -Released by mild treatment (electrostatics/ H-bonds)
       -Associates with polar head groups of membranes:
@@ -95,6 +100,7 @@ Proteins in Membranes:
       -Transmembrane segments are predominantly hydrophobic
       -W and Y cluster at non-polar/polar interface
       -Charged amino acids only in aqueous domains
+      -See Amino Acid Distribution picture
     -Amphitropic Membrane Proteins:
       -Found both in cytosol and on membrane
       -Reversible association via regulation (such as phosphorylation)
@@ -104,6 +110,7 @@ Physical Properties of Membranes:
   -Exists in various phases and can transition between them
   -Only permeable to small polar solutes and non-polar compounds
   -Chemical treatment can increase permeability 
+
   -Phases:
     -Gel phase = individual molecules cannot move around 
     -Fluid phase = individual molecules can move around 
@@ -130,6 +137,7 @@ Membrane Dynamics:
 Fluorescence Recovery Aher Photobleaching (FRAP):
   -Monitor lateral diffusion w/ rate of fluorescence return
   -Diffusion coefficient of a lipid in a leaflet can be found 
+  -See FRAP picture
 
 Membrane Rafts:
   -Lipid distribution in a single leaflet not random or uniform 
@@ -137,17 +145,21 @@ Membrane Rafts:
   -More ordered (liquid ordered raft on ocean of disordered lipids)
   -Contains specific doubly or triply acylated proteins 
   -Allows segregation of proteins in the membrane 
+  -See Membrane Raft picture
 
 Caveolin:
   -Forces membrane curvature when several caveolin dimers are concentrate in a small region
   -Forms a caveola
-
+  -See Caveolin picture
+  -See Other Modes of Membrane Curvature picture
+  
 Membrane Fusion:
   -Membranes can fuse without losing continuity 
   -Can be spontaneous or protein mediated:
     -Examples of protein mediation:
       -Entry of the flu into host cell
       -Release of neurotransmitters at nerve synapses
+      -See Examples of Membrane Fusion picture
   -Endocytosis = Import
   -Exocytosis = Export
 
@@ -156,23 +168,30 @@ Transport Across Membranes:
   -Passive diffusion of polar molecules involves desolvation, has a high activation barrier 
   -Transport across the membrane can be facilitated by proteins that provide an alternative diffusion path:
     -Proteins called transporters of permeases
+
   -Passive Transport:
     -Simple diffusion
     -High to low concentration of solute 
     -Charged to neutral
-      Both factors called electrochemical potential
+      -Both factors called electrochemical potential
+    -See Types of Transport picture
+
   -Transporting Polar Solutes:
     -Need to lose hydration shell, diffuse through ~30 Å of lipids, and then need to rehydrate 
     -Membrane proteins lower the activation energy by providing stabilizing interactions
+
   -Types of Transport Systems:
+    -See Types of Transport picture.
     -Uniport only moves one solute
     -Some can transport two solutes simultaneously, called Cotransport
+  -See Transport System Classes picture
       -Symports move both in same direction
       -Antiports move them the opposite directions 
     -Active Transport:
       -Primary active transport uses ATP -> ADP for energy to move solutes against gradient 
       -Secondary active transport used electrochemical gradient to drive cotransport of second solute
-    -See Types of Transport picture.
+      -See Active Transport picture
+
   -Channels and Transporters (Pumps):
     -Channels work like doors, one gate:
       -Rate similar to unhindered diffusion
@@ -180,6 +199,7 @@ Transport Across Membranes:
     -Transporters work like an airlock, two gates, only one open at a time:
       -Rate far below free diffusion
       -Passive and Active transport
+    -See Channels vs Transporters picture
 
 P-Type ATPase:
   -3 cytoplasmic domains = A, N, and P
@@ -187,9 +207,11 @@ P-Type ATPase:
   -The A domain removes the phosphate at every catalytic cycle of the pump
   -Moves 3 Na+ out of the membrane and 2 K+ into the membrane at the same time
     -50 to 70 mV membrane potential generated
+  -See ATPase picture
 
 V-Type ATPase = Uses ATP to move protons
 F-Type ATPase = uses proton gradient to create ATP
+See F and V Type Proteins
 
 ATP binding cassette transporters:
   - Pump amino acids, proteins, metal ions, lipids, drugs, etc out of cells against gradient 
@@ -209,5 +231,6 @@ Patch Clamp:
   -Pull off a tiny patch of membrane with one or a few ion channels
   -Put the patch in aqueous solution and clamp the membrane potential at a fixed value
   -Measure the current that must flow to maintain the voltage
+  -See Patch Clamp picture
 
 
