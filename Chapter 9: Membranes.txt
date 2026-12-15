@@ -174,7 +174,6 @@ Transport Across Membranes:
     -High to low concentration of solute 
     -Charged to neutral
       -Both factors called electrochemical potential
-    -See Types of Transport picture
 
   -Transporting Polar Solutes:
     -Need to lose hydration shell, diffuse through ~30 Å of lipids, and then need to rehydrate 
