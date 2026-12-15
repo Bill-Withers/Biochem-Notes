@@ -43,7 +43,7 @@ Composition:
   -Galactolipids abundant in chloroplasts but almost absent in animals 
 
 Common Features:
-  -Sheet-like, flexible structure 30-100 Angstrom thick (3-10 nm)
+  -Sheet-like, flexible structure 30-100 Å thick (3-10 nm)
   -Bilayer, except archaebacteria which has a monolayer of bifunctional lipids
   -Stabilized by hydrophobic effect 
   -Protein molecules can span membrane 
@@ -51,7 +51,7 @@ Common Features:
 
 Asymmetry:
   -Every component of the membrane is asymmetric 
-  -Leaflets have different lipid compositions 
+  -Leaflets have different lipid compositions: 
     -Some lipids prefer to be either on the inside or the outside
     -Inside more negatively charged (-60 mV)
   -Proteins:
@@ -63,4 +63,123 @@ Asymmetry:
     If on platelet, start blood clotting. Otherwise, start apoptosis
 
 Proteins in Membranes:
+  -Functions:
+    -Receptors detecting signals from outside:
+      -Light (opsin)
+      -Hormones (insulin receptor)
+      -NeurotransmiRers (acetylcholine receptor)
+      -Pheromones (taste and smell receptors)
+    -Channels, gates, and pumps:
+      -Nutrients (transport of sugars)
+      -Ions (K-channel)
+      -NeurotransmiRers (serotonin reuptake protein)
+    -Enzymes:
+      -Lipid biosynthesis (some acyltransferases)
+      -ATP synthesis (F 0F 1 ATPase/ATP synthase)
+  -Types:
+    -Peripheral Membrane Proteins:
+      -Released by mild treatment (electrostatics/ H-bonds)
+      -Associates with polar head groups of membranes:
+        -Loose association through ionic interactions 
+      -Removed by disrupting ionic interactions with high salt or change in pH:
+        -Carbonate commonly used at high pH
+    -Integral Membrane Proteins:
+      -Released by detergents, organic solvents or denaturants (hydrophobic interactions)
+      -Spans entire membrane
+      -Asymmetric = different domains in different compartments 
+      -Tightly associated with membrane: 
+        -Hydrophobic stretches interact with hydrophobic region on membrane 
+      -Removed by detergents that disrupt membrane
+      -6 to 7 turns of an α-helix to span membrane or 7-9 residues in β conformation
+      -Trypsin cleaves extracellular domains only
+      -Transmembrane segments are predominantly hydrophobic
+      -W and Y cluster at non-polar/polar interface
+      -Charged amino acids only in aqueous domains
+    -Amphitropic Membrane Proteins:
+      -Found both in cytosol and on membrane
+      -Reversible association via regulation (such as phosphorylation)
+
+Physical Properties of Membranes:
+  -Dynamic and flexible structures
+  -Exists in various phases and can transition between them
+  -Only permeable to small polar solutes and non-polar compounds
+  -Chemical treatment can increase permeability 
+  -Phases:
+    -Gel phase = individual molecules cannot move around 
+    -Fluid phase = individual molecules can move around 
+    -Heating = gel -> fluid
+    -Under physiological conditions, more fluid-like than gel-like
+    -Fluidity mainly determined by fatty acid composition:
+      -Unsaturated fatty acids = more fluid-like
+      -Saturated fatty acid = more gel-like
+    -At higher temps, need more saturated fatty acid for integrity
+    -At lower temps, need more unsaturated fatty acids for fluidity
+    -Sterols in membranes work the opposite way:
+      -Sterols with unsaturated fatty acid = more gel-like
+      -Sterols with saturated fatty acid = more fluid-like
+
+Membrane Dynamics:
+  -Lateral Diffusion = Individual lipids move within leaflet
+  -Transverse Diffusion:
+    -Individual membranes move between leaflets:
+      -Catalyzed by flipases
+      -Flippase = out -> in
+      -Floppase = in -> out
+      -Scramblase = either, works towards equilibrium
+
+Fluorescence Recovery Aher Photobleaching (FRAP):
+  -Monitor lateral diffusion w/ rate of fluorescence return
+  -Diffusion coefficient of a lipid in a leaflet can be found 
+
+Membrane Rafts:
+  -Lipid distribution in a single leaflet not random or uniform 
+  -Contain clusters of glycosphingolipids with longer-than-usual tails
+  -More ordered (liquid ordered raft on ocean of disordered lipids)
+  -Contains specific doubly or triply acylated proteins 
+  -Allows segregation of proteins in the membrane 
+
+Caveolin:
+  -Forces membrane curvature when several caveolin dimers are concentrate in a small region
+  -Forms a caveola
+
+Membrane Fusion:
+  -Membranes can fuse without losing continuity 
+  -Can be spontaneous or protein mediated:
+    -Examples of protein mediation:
+      -Entry of the flu into host cell
+      -Release of neurotransmitters at nerve synapses
+  -Endocytosis = Import
+  -Exocytosis = Export
+
+Transport Across Membranes:
+  -Membranes permeable to small non-polar molecules that passively diffuse through the membrane
+  -Passive diffusion of polar molecules involves desolvation, has a high activation barrier 
+  -Transport across the membrane can be facilitated by proteins that provide an alternative diffusion path:
+    -Proteins called transporters of permeases
+  -Passive Transport:
+    -Simple diffusion
+    -High to low concentration of solute 
+    -Charged to neutral
+      Both factors called electrochemical potential
+  -Transporting Polar Solutes:
+    -Need to lose hydration shell, diffuse through ~30 Å of lipids, and then need to rehydrate 
+    -Membrane proteins lower the activation energy by providing stabilizing interactions
+  -Types of Transport Systems:
+    -Uniport only moves one solute
+    -Some can transport two solutes simultaneously, called Cotransport
+      -Symports move both in same direction
+      -Antiports move them the opposite directions 
+    -Active Transport:
+      -Primary active transport uses ATP -> ADP for energy to move solutes against gradient 
+      -Secondary active transport used electrochemical gradient to drive cotransport of second solute
+    -See Types of Transport picture.
+  -Channels and Transporters (Pumps):
+    -Channels work like doors, one gate:
+      -Rate similar to unhindered diffusion
+      -Direction of ion movement determined by electrochemical potential
+    -Transporters work like an airlock, two gates, only one open at a time:
+      -Rate far below free diffusion
+      -Passive and Active transport
+
+P-Type ATPase:
   -
