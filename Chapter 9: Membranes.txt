@@ -182,4 +182,32 @@ Transport Across Membranes:
       -Passive and Active transport
 
 P-Type ATPase:
-  -
+  -3 cytoplasmic domains = A, N, and P
+  -Undergo phosphorylation (P) during their catalytic cycle
+  -The A domain removes the phosphate at every catalytic cycle of the pump
+  -Moves 3 Na+ out of the membrane and 2 K+ into the membrane at the same time
+    -50 to 70 mV membrane potential generated
+
+V-Type ATPase = Uses ATP to move protons
+F-Type ATPase = uses proton gradient to create ATP
+
+ATP binding cassette transporters:
+  - Pump amino acids, proteins, metal ions, lipids, drugs, etc out of cells against gradient 
+
+Valinomycin = peptide ionophore that moves K+ across membrane to equalize concentration, Momensin does same thing for Na+
+
+Aquaporins allow rapid water passage through membranes
+
+Ion Channels:
+  -Ligand-gated channels:
+    -Binding change conformation
+  -Voltage-gated channels
+    -Change in transmembrane electrical potential induced a conformational change from a charged protein domain.
+  -Typically open in a fraction of millisecond, and may remain open for milliseconds, very fast signal transmission in the nervous system
+
+Patch Clamp:
+  -Pull off a tiny patch of membrane with one or a few ion channels
+  -Put the patch in aqueous solution and clamp the membrane potential at a fixed value
+  -Measure the current that must flow to maintain the voltage
+
+
