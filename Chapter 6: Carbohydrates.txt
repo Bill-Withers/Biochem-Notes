@@ -51,7 +51,7 @@ Structures To Know:
   -Lactose, sucrose
   -Glycogen, starch
 
-Hawthorn Projection:
+Haworth Projection:
   - Right = up
   - Left = down
 
