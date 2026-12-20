@@ -52,8 +52,8 @@ Structures To Know:
   -Glycogen, starch
 
 Haworth Projection:
-  - Right = up
-  - Left = down
+  - Right = down
+  - Left = left
 
 Pentoses and Hexoses Readily Undergo Intramolecular Cyclization:
   -Last chiral OH attacks carbonyl 
