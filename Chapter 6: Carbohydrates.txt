@@ -28,7 +28,7 @@ Size Classes:
     -Simple sugars
     -Most abundant in nature = D-glucose
   -Oligosaccharides:
-    -Shortt chain of monosaccharides joined by glycosidic bonds
+    -Short chain of monosaccharides joined by glycosidic bonds
     -Most abundant = disaccharides like sucrose
   -Polysaccharides:
     -Polymers containing more than 20 monosaccharides
