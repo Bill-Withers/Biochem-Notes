@@ -116,7 +116,7 @@ Glycogen:
 
 Starch:
   -Mixture of 2 homopolysaccharides of glucose
-  -Amylose is an unbranched polymer (α 1->4) lined residue
+  -Amylose is an unbranched polymer (α 1->4) linear residue
   -Amylopectin is a branched, but branch points with α 1->6 every 24-30 residues
     -Molecular weight up to 200 million
   -Main storage polysaccharides in plants
