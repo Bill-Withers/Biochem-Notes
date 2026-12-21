@@ -53,7 +53,7 @@ Structures To Know:
 
 Haworth Projection:
   - Right = down
-  - Left = left
+  - Left = up
 
 Pentoses and Hexoses Readily Undergo Intramolecular Cyclization:
   -Last chiral OH attacks carbonyl 
